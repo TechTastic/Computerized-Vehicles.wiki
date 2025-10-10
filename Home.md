@@ -76,7 +76,7 @@ This is the bundle of Lua functions returned by the above methods!
 - Returns a table representing a list of Seats.
 
 `getGuns():table`
-- Returns a table representing a list of [Guns]().
+- Returns a table representing a list of [Guns](https://github.com/TechTastic/Computerized-Vehicles/wiki#gun).
 
 `addPart(id:string, slot:number)`  
 This method attempts to install a new part in the given slot.
@@ -348,7 +348,7 @@ This method attempts to seat the provided entity in the seat.
 - Returns whether the seating was successful.
 
 `getGuns():table`  
-- Returns a table representing a list of [Guns]() for the seat.
+- Returns a table representing a list of [Guns](https://github.com/TechTastic/Computerized-Vehicles/wiki#gun) for the seat.
 
 ---
 
