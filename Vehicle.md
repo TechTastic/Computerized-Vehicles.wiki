@@ -27,7 +27,7 @@ This is the bundle of Lua functions returned by the above methods!
 - Returns whether the Vehicle is actively being refueled.
 
 `getFuelTank():table`
-- Returns a table representing the [FuelTank](https://github.com/TechTastic/Computerized-Vehicles/wiki#fueltank).
+- Returns a table representing the [FuelTank](https://github.com/TechTastic/Computerized-Vehicles/wiki/Fuel-Tank).
 
 `getEngines():table`
 - Returns a table representing a list of Engines.
