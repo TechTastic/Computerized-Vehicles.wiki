@@ -54,7 +54,7 @@ This is the bundle of Lua functions returned by the above methods!
 `getPosition():table`
 - Returns the position of the Vehicle as a table.
 
--getOrientation():table`
+`getOrientation():table`
 - Returns the orientation of the Vehicle along each axis as a table.
 
 `getDefinition():table`
@@ -76,7 +76,7 @@ This is the bundle of Lua functions returned by the above methods!
 - Returns a table representing a list of Seats.
 
 `getGuns():table`
-- Returns a table representing a list of Guns.
+- Returns a table representing a list of [Guns]().
 
 `addPart(id:string, slot:number)`  
 This method attempts to install a new part in the given slot.
@@ -189,7 +189,7 @@ This method, when provided a boolean, activates or deactivates the taxi light. O
 
 ## FuelTank
 
-This is the bundle of Lua functions returned by the Vehicle#getFuelTank` method!
+This is the bundle of Lua functions returned by the `Vehicle#getFuelTank` method!
 
 ### Methods
 `getUniqueId():string`
@@ -236,4 +236,149 @@ This method clears all the fluid out of the tank.
 
 ## Engine
 
-This is the bundle of Lua functions returned by the Vehicle#getEngines` method!
+This is the bundle of Lua functions returned by the `Vehicle#getEngines` method!
+
+### Methods
+`getUniqueId():string`
+- Returns the Unique UUID of the engine.
+
+`getMass():number`
+- Returns the mass of the engine.
+
+`getMotion():table`
+- Returns the motion of the engine along each axis as a table.
+
+`getPosition():table`
+- Returns the position of the engine as a table.
+
+`getOrientation():table`
+- Returns the orientation of the engine along each axis as a table.
+
+`isMagnetoActive():boolean`
+- Returns whether the magneto is active.
+
+`setMagnetoActive([active:boolean])`  
+This method, when provided a boolean, activates or deactivates the magneto. Otherwise, it will toggle the magneto.
+- `active` is an optional boolean representing whether to activate or deactivate the magneto.
+
+`isInLiquid():boolean`
+- Returns whether the engine is in liquid.
+
+`startEngine()`  
+This method starts the engine.
+
+`handStartEngine()`  
+This method starts the engine by hand.
+
+`autoStartEngine()`  
+This method autostarts the engine.
+
+`stallEngine(signal:string)`  
+This method stalls the engine based on the provided signal.
+- `signal` is a string representing the Signal enum. Possible values included:
+  - `HS_ON`
+  - `AS_ON`
+  - `BACKFIRE`
+  - `SHIFT_UP`
+  - `SHIFT_DOWN`
+  - `SHIFT_NEUTRAL`
+  - `BAD_SHIFT`
+  - `START`
+  - `INACTIVE`
+  - `FUEL_OUT`
+  - `DEAD_VEHICLE`
+  - `INVALID_DIMENSION`
+  - `TOO_SLOW`
+  - `DROWN`
+  - `DAMAGE`
+  - `LINK`
+
+`backfireEngine()`  
+This method causes the engine to backfire.
+
+`badshiftEngine()`  
+This method stalls the engine like a bad shift would.
+
+`shiftUp():boolean`  
+This method shifts the gear up.
+- Returns whether the shift up was successful.
+
+`shiftDOwn():boolean`  
+This method shifts the gear down.
+- Returns whether the shift down was successful.
+
+`shiftNeutral()`  
+This method shifts the engine into neutral.
+
+`getCurrentGear():number`
+- Returns the current gear of the engine.
+
+---
+
+## Seat
+
+This is the bundle of Lua functions returned by the `Vehicle#getSeats` method!
+
+### Methods
+`getUniqueId():string`
+- Returns the Unique UUID of the seat.
+
+`getMass():number`
+- Returns the mass of the seat.
+
+`getMotion():table`
+- Returns the motion of the seat along each axis as a table.
+
+`getPosition():table`
+- Returns the position of the seat as a table.
+
+`getOrientation():table`
+- Returns the orientation of the seat along each axis as a table.
+
+`getRider():string`
+- Returns the UUID of the current rider or nil if there is no rider.
+
+`removeRider()`  
+This method ejects the current rider.
+
+`setRider(id:string[, facesForward:boolean]):boolean`
+This method attempts to seat the provided entity in the seat.
+- `id` is a string representing the UUID of the new rider.
+- `facesForward` is a boolean representing whether to force the entity to face forwards, defaults to true.
+- Returns whether the seating was successful.
+
+`getGuns():table`  
+- Returns a table representing a list of [Guns]() for the seat.
+
+---
+
+## Gun
+
+This is the bundle of Lua functions returned by the `Vehicle#getGuns` and `Seat#getGuns` methods!
+
+### Methods
+`getUniqueId():string`
+- Returns the Unique UUID of the gun.
+
+`getMass():number`
+- Returns the mass of the gun.
+
+`getMotion():table`
+- Returns the motion of the gun along each axis as a table.
+
+`getPosition():table`
+- Returns the position of the gun as a table.
+
+`getOrientation():table`
+- Returns the orientation of the gun along each axis as a table.
+
+`setAmmo(id:string[, amount:number])`  
+This method reloads the gun with the ammo corresponding to the provided item ID.
+- `id` is a string representing the item ID of the bullet.
+- `amount` is a number representing the amount to reload, defaults to 0;
+
+`tryToReload(id:string[, swap:boolean]):boolean`  
+This method attempts to reload the gun using the ammo corresponding to the provided item ID.
+- `id` is a string representing the item ID of the bullet.
+- `swap` is a boolean representing whether to swap out the bullets if full, defaults to false.
+- Returns whether the gun was successfully reloaded.
