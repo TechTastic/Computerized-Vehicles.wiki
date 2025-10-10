@@ -1,7 +1,7 @@
 The **Vehicle API** is available to Command Computers and has a few methods of note.  
 *Note: Use `/data get entity <entity UUID> uniqueUUID` to get the **Unique UUID** of the target vehicle.*
 
-### API
+## API
 - `vehicles`
 
 ### Methods
