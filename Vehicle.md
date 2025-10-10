@@ -38,10 +38,11 @@ This is the bundle of Lua functions returned by the above methods!
 `getGuns():table`
 - Returns a table representing a list of [Guns](https://github.com/TechTastic/Computerized-Vehicles/wiki/Gun).
 
-`addPart(id:string, slot:number)`  
+`addPart(id:string, slot:number):table`  
 This method attempts to install a new part in the given slot.
 - `id` is a string that represents the item ID of the new part.
 - `slot` is a number that represents the slot index to install the new part into.
+- Returns the Part added
 
 `removePart(slot:number)`  
 This method removes the part in the provided slot.
