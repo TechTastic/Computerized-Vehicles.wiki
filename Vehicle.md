@@ -30,10 +30,10 @@ This is the bundle of Lua functions returned by the above methods!
 - Returns a table representing the [Fuel Tank](https://github.com/TechTastic/Computerized-Vehicles/wiki/Fuel-Tank).
 
 `getEngines():table`
-- Returns a table representing a list of Engines.
+- Returns a table representing a list of [Engines](https://github.com/TechTastic/Computerized-Vehicles/wiki/Engine).
 
 `getSeats():table`
-- Returns a table representing a list of Seats.
+- Returns a table representing a list of [Seats](https://github.com/TechTastic/Computerized-Vehicles/wiki/Seat).
 
 `getGuns():table`
 - Returns a table representing a list of [Guns](https://github.com/TechTastic/Computerized-Vehicles/wiki/Gun).
