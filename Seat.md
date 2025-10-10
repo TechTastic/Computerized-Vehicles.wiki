@@ -23,7 +23,7 @@ This is the bundle of Lua functions returned by the `Vehicle#getSeats` method!
 `removeRider()`  
 This method ejects the current rider.
 
-`setRider(id:string[, facesForward:boolean]):boolean`
+`setRider(id:string[, facesForward:boolean]):boolean`  
 This method attempts to seat the provided entity in the seat.
 - `id` is a string representing the UUID of the new rider.
 - `facesForward` is a boolean representing whether to force the entity to face forwards, defaults to true.
