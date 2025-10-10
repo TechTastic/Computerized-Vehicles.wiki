@@ -5,22 +5,22 @@ The **Vehicle API** is available to Command Computers and has a few methods of n
 
 ### Methods
 `getVehicle(id:string):table`  
-This method takes in the Unique UUID of an existing vehicle and returns the target [Vehicle]()!
+This method takes in the Unique UUID of an existing vehicle and returns the target [Vehicle](https://github.com/TechTastic/Computerized-Vehicles/wiki#vehicle)!
 - `id` is a string representing the Unique UUID of the Vehicle.
-- Returns a table representing a Vehicle
+- Returns a table representing a Vehicle.
 
 `getAllVehiclesInArea(min:table, max:table):table`  
-This method takes in two vectors for the minimum position and the maximum position of the target area and returns all vehicles within the area!
+This method takes in two vectors for the minimum position and the maximum position of the target area and returns all [Vehicles](https://github.com/TechTastic/Computerized-Vehicles/wiki#vehicle) within the area!
 - `min` is a table representing the minimum position of the target area.
 - `max` is a table representing the maximum position of the target area.
 - Returns a table representing a list of all Vehicles within the target area.
 
 `deleteVehicle(id:string)`  
-This method takes in the Unique UUID of an existing vehicle and deletes it!
+This method takes in the Unique UUID of an existing [Vehicle](https://github.com/TechTastic/Computerized-Vehicles/wiki#vehicle) and deletes it!
 - `id` is a string representing the Unique UUID of the Vehicle.
 
 `spawnVehicle(id:string[, pos:table[, rot:table[, motion:table[, mud:number]):table`  
-This method takes in an item ID (along with other optional parameters) and spawns and returns a new vehicle matching the provided parameters!`
+This method takes in an item ID (along with other optional parameters) and spawns and returns a new [Vehicle](https://github.com/TechTastic/Computerized-Vehicles/wiki#vehicle) matching the provided parameters!`
 - `id` is a string representing the item ID of the IV/MTS vehicle item.
 - `pos` is a table representing the position of the new Vehicle.
 - `rot` is a table representing the orientation along each axis of the new Vehicle.
@@ -103,4 +103,88 @@ This method sets the mud accumulation of the Vehicle.
 
 `setThrottle(throttle:number)`  
 This method sets the throttle of the Vehicle.
-- `throttle` is a number representing the new throttle between 0 and 1.
+- `throttle` is a number representing the new throttle of 0 or 1.
+
+`getBrakeLevel():number`
+- Returns the current brake level of the Vehicle.
+
+`setBrakeLevel(brakeLevel:number)`  
+This method sets the brake level of the Vehicle.
+- `brakeLevel` is a number representing the new brake level of 0 or 1.
+
+`isParkingBrakeActive():boolean`
+- Returns whether the parking brake is active.
+
+`setParkingBrakeActive([active:boolean])`  
+This method, when provided a boolean, sets the parking brake. Otherwise, it will toggle the parking brake.
+- `active` is an optional boolean representing whether to activate or deactivate the parking brake.
+
+`getTurningInput():number`
+- Returns the turning angle of the Vehicle.
+
+`setTurningInput(angle:number)`  
+This method sets the turning input angle of the Vehicle.
+- `angle` is a number representing the new turning angle in degrees.
+
+`isHornActive():boolean`
+- Returns whether the horn is active.
+
+`setHornActive([active:boolean])`  
+This method, when provided a boolean, activates or deactivates the horn. Otherwise, it will toggle the horn.
+- `active` is an optional boolean representing whether to activate or deactivate the horn.
+
+`isTurnSignalActive(left:boolean):boolean`  
+This method determines whether the left or right turn signals are active depending on the provided boolean.
+- `left` is a boolean representing whether to check the left or right turn signal.
+- Returns whether the determined turn signal is active.
+
+`setTurnSignalActive(left:boolean[, active:boolean])`  
+This method activates or deactivates the left or right turn signals when provided the second optional boolean, otherwise it will toggle the target turn signal.
+- `left` is a boolean representing whether to set the left or right turn signal.
+- `active` is an optional boolean representing whether to activate or deactivate the parking brake.
+
+`isHeadLightActive():boolean`
+- Returns whether the headlights are active.
+
+`setHeadLightActive([active:boolean])`  
+This method, when provided a boolean, activates or deactivates the headlights. Otherwise, it will toggle the headlights.
+- `active` is an optional boolean representing whether to activate or deactivate the headlights.
+
+`isLandingLightActive():boolean`
+- Returns whether the landing light is active.
+
+`setLandingLightActive([active:boolean])`  
+This method, when provided a boolean, activates or deactivates the landing light. Otherwise, it will toggle the landing light.
+- `active` is an optional boolean representing whether to activate or deactivate the landing light.
+
+`isNavLightsActive():boolean`
+- Returns whether the navigation lights is active.
+
+`setNavLightsActive([active:boolean])`  
+This method, when provided a boolean, activates or deactivates the navigation lights. Otherwise, it will toggle the navigation lights.
+- `active` is an optional boolean representing whether to activate or deactivate the navigation lights.
+
+`isRunningLightActive():boolean`
+- Returns whether the running light is active.
+
+`setRunningLightActive([active:boolean])`  
+This method, when provided a boolean, activates or deactivates the running light. Otherwise, it will toggle the running light.
+- `active` is an optional boolean representing whether to activate or deactivate the running light.
+
+`isStrobeLightActive():boolean`
+- Returns whether the strobe light is active.
+
+`setStrobeLightActive([active:boolean])`  
+This method, when provided a boolean, activates or deactivates the strobe light. Otherwise, it will toggle the strobe light.
+- `active` is an optional boolean representing whether to activate or deactivate the strobe light.
+
+`isTaxiLightActive():boolean`
+- Returns whether the taxi light is active.
+
+`setHornActive([active:boolean])`  
+This method, when provided a boolean, activates or deactivates the taxi light. Otherwise, it will toggle the taxi light.
+- `active` is an optional boolean representing whether to activate or deactivate the taxi light.
+
+---
+
+## FuelTank
