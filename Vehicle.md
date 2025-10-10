@@ -27,7 +27,7 @@ This is the bundle of Lua functions returned by the above methods!
 - Returns whether the Vehicle is actively being refueled.
 
 `getFuelTank():table`
-- Returns a table representing the [FuelTank](https://github.com/TechTastic/Computerized-Vehicles/wiki/Fuel-Tank).
+- Returns a table representing the [Fuel Tank](https://github.com/TechTastic/Computerized-Vehicles/wiki/Fuel-Tank).
 
 `getEngines():table`
 - Returns a table representing a list of Engines.
@@ -36,7 +36,7 @@ This is the bundle of Lua functions returned by the above methods!
 - Returns a table representing a list of Seats.
 
 `getGuns():table`
-- Returns a table representing a list of [Guns](https://github.com/TechTastic/Computerized-Vehicles/wiki#gun).
+- Returns a table representing a list of [Guns](https://github.com/TechTastic/Computerized-Vehicles/wiki/Gun).
 
 `addPart(id:string, slot:number)`  
 This method attempts to install a new part in the given slot.
@@ -63,14 +63,14 @@ This method sets the mud accumulation of the Vehicle.
 
 `setThrottle(throttle:number)`  
 This method sets the throttle of the Vehicle.
-- `throttle` is a number representing the new throttle of 0 or 1.
+- `throttle` is a number representing the new throttle between 0 and 1.
 
 `getBrakeLevel():number`
 - Returns the current brake level of the Vehicle.
 
 `setBrakeLevel(brakeLevel:number)`  
 This method sets the brake level of the Vehicle.
-- `brakeLevel` is a number representing the new brake level of 0 or 1.
+- `brakeLevel` is a number representing the new brake level between 0 and 1.
 
 `isParkingBrakeActive():boolean`
 - Returns whether the parking brake is active.
