@@ -6,7 +6,7 @@ The **Vehicle API** is available to Command Computers and has a few methods of n
 
 ### Methods
 `getVehicle(id:string):table`  
-This method takes in the Unique UUID of an existing vehicle and returns the target [Vehicle](https://github.com/TechTastic/Computerized-Vehicles/wiki#vehicle)!
+This method takes in the Unique UUID of an existing vehicle and returns the target Vehicle](https://github.com/TechTastic/Computerized-Vehicles/wiki/Vehicle)!
 - `id` is a string representing the Unique UUID of the Vehicle.
 - Returns a table representing a Vehicle.
 
