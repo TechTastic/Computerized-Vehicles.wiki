@@ -18,4 +18,4 @@ This is the bundle of Lua functions returned by the `Vehicle#getInteractables` m
 - Returns the orientation of the interactable along each axis as a table.
 
 `getFuelTank():table`
-- Returns a table representing the [Fuel Tank]().
+- Returns a table representing the [Fuel Tank](https://github.com/TechTastic/Computerized-Vehicles/wiki/Fuel-Tank).
