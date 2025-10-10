@@ -38,6 +38,18 @@ This is the bundle of Lua functions returned by the above methods!
 `getGuns():table`
 - Returns a table representing a list of [Guns](https://github.com/TechTastic/Computerized-Vehicles/wiki/Gun).
 
+`getGenericParts():table`
+- Returns a table representing a list of [Generic Parts](https://github.com/TechTastic/Computerized-Vehicles/wiki/Generic-Parts).
+
+`getGroundDevices():table`
+- Returns a table representing a list of [Ground Devices](https://github.com/TechTastic/Computerized-Vehicles/wiki/Ground).
+
+`getInteractables():table`
+- Returns a table representing a list of [Interactables](https://github.com/TechTastic/Computerized-Vehicles/wiki/Interactable).
+
+`getPropellors():table`
+- Returns a table representing a list of [Propellors](https://github.com/TechTastic/Computerized-Vehicles/wiki/Propellor).
+
 `addPart(id:string, slot:number):table`  
 This method attempts to install a new part in the given slot.
 - `id` is a string that represents the item ID of the new part.
