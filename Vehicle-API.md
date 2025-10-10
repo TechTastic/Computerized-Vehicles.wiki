@@ -34,3 +34,6 @@ This method takes in an item ID (along with other optional parameters) and spawn
 
 `getAllPossibleParts():table`
 - Returns a list of all item IDs associated with an IV/MTS part.
+
+`getAllPossibleBullets():table`
+- Returns a list of all item IDs associated with an IV/MTS bullet.
