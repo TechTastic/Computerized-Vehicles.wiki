@@ -1,4 +1,5 @@
-This is the bundle of Lua functions returned by the `Vehicle#getEngines` method!
+This is the bundle of Lua functions returned by the `Vehicle#getEngines` method!  
+*Note: Each method for this table have a built-in validation check for if the tank still exists!*
 
 ### Methods
 `getUniqueId():string`
