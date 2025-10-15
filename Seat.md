@@ -17,6 +17,15 @@ This is the bundle of Lua functions returned by the `Vehicle#getSeats` method!
 `getOrientation():table`
 - Returns the orientation of the seat along each axis as a table.
 
+`getDefinition():table`
+- Returns the ***full*** JSON definition of the Vehicle.
+
+`getCustomVariable(variableName:string):table`
+- Returns the specified [Custom Variable](https://github.com/TechTastic/Computerized-Vehicles/wiki/Computed-Variables).
+
+`getAllVariables():table`
+- Returns a list of [Custom Variables](https://github.com/TechTastic/Computerized-Vehicles/wiki/Computed-Variables) with the keys being the variable names.
+
 `getRider():string`
 - Returns the UUID of the current rider or nil if there is no rider.
 
