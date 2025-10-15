@@ -20,6 +20,12 @@ This is the bundle of Lua functions returned by the above methods!
 `getDefinition():table`
 - Returns the ***full*** JSON definition of the Vehicle.
 
+`getCustomVariable(variableName:string):table`
+- Returns the specified [Custom Variable](https://github.com/TechTastic/Computerized-Vehicles/wiki/Computed-Variables).
+
+`getAllVariables():table`
+- Returns a list of [Custom Variables](https://github.com/TechTastic/Computerized-Vehicles/wiki/Computed-Variables) with the keys being the variable names.
+
 `getSpeed():number`
 - Returns the indicated speed of the Vehicle.
 
